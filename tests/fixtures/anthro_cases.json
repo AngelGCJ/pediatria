@@ -1,0 +1,1010 @@
+[
+ {
+  "dob": "2026-12-08",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 3.3,
+  "height": 50,
+  "position": "auto",
+  "hc": 34,
+  "muac": null,
+  "age": "0 años, 0 meses y 10 días",
+  "adjHeight": 50,
+  "bmi": 13.2,
+  "expected": {
+   "pe": [
+    -0.28,
+    38.9550400593733,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "3 - 4 kg",
+    null
+   ],
+   "te": [
+    -0.44,
+    32.9194346958676,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "48.9 - 52.7 cm",
+    null
+   ],
+   "pt": [
+    -0.17,
+    43.1611826136831,
+    "Peso adecuado para la talla (-1 a +1 DE)",
+    false,
+    "3.1 - 3.7 kg",
+    null
+   ],
+   "imc": [
+    -0.09,
+    46.5319693504666,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE) *<5a*",
+    false,
+    "3 - 3.7 kg",
+    null
+   ],
+   "pc": [
+    -0.73,
+    23.3453572990363,
+    "Normal (-2 a +2 DE)",
+    true,
+    "33.7 - 36 cm",
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2026-10-15",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 5.5,
+  "height": 58,
+  "position": "auto",
+  "hc": 39,
+  "muac": null,
+  "age": "0 años, 2 meses y 3 días",
+  "adjHeight": 58,
+  "bmi": 16.35,
+  "expected": {
+   "pe": [
+    -0.23,
+    40.7643132113554,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "5 - 6.4 kg",
+    null
+   ],
+   "te": [
+    -0.38,
+    35.2632898158208,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "56.8 - 60.8 cm",
+    null
+   ],
+   "pt": [
+    0.18,
+    57.0528088100756,
+    "Peso adecuado para la talla (-1 a +1 DE)",
+    false,
+    "5 - 5.9 kg",
+    null
+   ],
+   "imc": [
+    -0.04,
+    48.5062513912961,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE) *<5a*",
+    false,
+    "5.1 - 6 kg",
+    null
+   ],
+   "pc": [
+    -0.24,
+    40.3793649253026,
+    "Normal (-2 a +2 DE)",
+    true,
+    "38.1 - 40.5 cm",
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2026-04-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 8.1,
+  "height": 70,
+  "position": "auto",
+  "hc": 44,
+  "muac": 14.5,
+  "age": "0 años, 8 meses y 0 días",
+  "adjHeight": 70,
+  "bmi": 16.53,
+  "expected": {
+   "pe": [
+    0.15,
+    55.9586851417365,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "7 - 9 kg",
+    null
+   ],
+   "te": [
+    0.52,
+    69.803737391935,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "66.4 - 71.1 cm",
+    null
+   ],
+   "pt": [
+    -0.09,
+    46.5905374346453,
+    "Peso adecuado para la talla (-1 a +1 DE)",
+    false,
+    "7.5 - 9 kg",
+    null
+   ],
+   "imc": [
+    -0.21,
+    41.7810691392974,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE) *<5a*",
+    false,
+    "7.6 - 9 kg",
+    null
+   ],
+   "pc": [
+    0.47,
+    68.1065211491679,
+    "Normal (-2 a +2 DE)",
+    true,
+    "42 - 44.7 cm",
+    null
+   ],
+   "pb": [
+    0.42,
+    66.3495756227619,
+    "Adecuado para la edad (>= -1 DE)",
+    false,
+    "12.9 - 15.2 cm",
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2025-04-13",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 11.2,
+  "height": 83,
+  "position": "standing",
+  "hc": 47,
+  "muac": 15,
+  "age": "1 años, 8 meses y 5 días",
+  "adjHeight": 83.7,
+  "bmi": 15.99,
+  "expected": {
+   "pe": [
+    -0.14,
+    44.3158431544078,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "10.2 - 12.7 kg",
+    null
+   ],
+   "te": [
+    -0.23,
+    40.7489190118815,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "81.5 - 87.2 cm",
+    null
+   ],
+   "pt": [
+    0,
+    50.1299377772245,
+    "Peso adecuado para la talla (-1 a +1 DE)",
+    false,
+    "10.3 - 12.2 kg",
+    null
+   ],
+   "imc": [
+    0.02,
+    50.8871034605405,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE) *<5a*",
+    false,
+    "10.4 - 12.1 kg",
+    null
+   ],
+   "pc": [
+    -0.54,
+    29.6049870130054,
+    "Normal (-2 a +2 DE)",
+    true,
+    "46.4 - 49.1 cm",
+    null
+   ],
+   "pb": [
+    0.05,
+    51.8163852549769,
+    "Adecuado para la edad (>= -1 DE)",
+    false,
+    "13.8 - 16.1 cm",
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2024-06-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 12.5,
+  "height": 91,
+  "position": "auto",
+  "hc": 48,
+  "muac": 15.2,
+  "age": "2 años, 6 meses y 0 días",
+  "adjHeight": 91,
+  "bmi": 15.09,
+  "expected": {
+   "pe": [
+    -0.13,
+    44.8533532537969,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "11.2 - 14.4 kg",
+    null
+   ],
+   "te": [
+    0.09,
+    53.6510263705524,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "87.1 - 94.2 cm",
+    null
+   ],
+   "pt": [
+    -0.35,
+    36.3207624557119,
+    "Peso adecuado para la talla (-1 a +1 DE)",
+    false,
+    "11.8 - 14.1 kg",
+    null
+   ],
+   "imc": [
+    -0.34,
+    36.6404965765303,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE) *<5a*",
+    false,
+    "11.8 - 14 kg",
+    null
+   ],
+   "pc": [
+    0.05,
+    51.8851985366483,
+    "Normal (-2 a +2 DE)",
+    true,
+    "46.5 - 49.3 cm",
+    null
+   ],
+   "pb": [
+    -0.09,
+    46.2948741876188,
+    "Adecuado para la edad (>= -1 DE)",
+    false,
+    "14.1 - 16.6 cm",
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2022-12-18",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 16,
+  "height": 102,
+  "position": "auto",
+  "hc": 50,
+  "muac": 16,
+  "age": "4 años, 0 meses y 0 días",
+  "adjHeight": 102,
+  "bmi": 15.38,
+  "expected": {
+   "pe": [
+    -0.17,
+    43.2788831734599,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "14.4 - 18.6 kg",
+    null
+   ],
+   "te": [
+    -0.32,
+    37.5822228497049,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "99.1 - 107.5 cm",
+    null
+   ],
+   "pt": [
+    0.05,
+    52.0378311740161,
+    "Peso adecuado para la talla (-1 a +1 DE)",
+    false,
+    "14.7 - 17.3 kg",
+    null
+   ],
+   "imc": [
+    0.04,
+    51.4936062897996,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE) *<5a*",
+    false,
+    "14.7 - 17.3 kg",
+    null
+   ],
+   "pc": [
+    -0.14,
+    44.2493955171142,
+    "Normal (-2 a +2 DE)",
+    true,
+    "48.7 - 51.7 cm",
+    null
+   ],
+   "pb": [
+    -0.11,
+    45.8036023519442,
+    "Adecuado para la edad (>= -1 DE)",
+    false,
+    "14.9 - 17.6 cm",
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2020-12-29",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 20,
+  "height": 115,
+  "position": "lying",
+  "hc": 51,
+  "muac": 17,
+  "age": "5 años, 11 meses y 19 días",
+  "adjHeight": 114.3,
+  "bmi": 15.31,
+  "expected": {
+   "pe": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "te": [
+    -0.13,
+    44.9976981252137,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "109.8 - 120.1 cm",
+    null
+   ],
+   "pt": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "imc": [
+    0.03,
+    51.0857221897922,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE)",
+    true,
+    "18.1 - 22.2 kg",
+    null
+   ],
+   "pc": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2019-09-18",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 24,
+  "height": 122,
+  "position": "auto",
+  "hc": null,
+  "muac": null,
+  "age": "7 años, 3 meses y 0 días",
+  "adjHeight": 122,
+  "bmi": 16.12,
+  "expected": {
+   "pe": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "te": [
+    -0.21,
+    41.5897418353694,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "117.8 - 128.5 cm",
+    null
+   ],
+   "pt": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "imc": [
+    0.39,
+    65.1551057805892,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE)",
+    true,
+    "21.2 - 25.5 kg",
+    null
+   ],
+   "pc": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2016-12-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 50,
+  "height": 138,
+  "position": "auto",
+  "hc": null,
+  "muac": null,
+  "age": "10 años, 0 meses y 0 días",
+  "adjHeight": 138,
+  "bmi": 26.25,
+  "expected": {
+   "pe": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "te": [
+    -0.1,
+    46.090864927762,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "132.2 - 145 cm",
+    null
+   ],
+   "pt": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "imc": [
+    2.7,
+    99.6505290930679,
+    "IMC para la edad: Obesidad (> +2 DE)",
+    false,
+    "28.3 - 36.2 kg",
+    null
+   ],
+   "pc": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2011-06-16",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 70,
+  "height": 178,
+  "position": "auto",
+  "hc": null,
+  "muac": null,
+  "age": "15 años, 6 meses y 2 días",
+  "adjHeight": 178,
+  "bmi": 22.09,
+  "expected": {
+   "pe": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "te": [
+    0.87,
+    80.9162659163827,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "163.4 - 179 cm",
+    null
+   ],
+   "pt": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "imc": [
+    0.69,
+    75.4858204061591,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE)",
+    true,
+    "56.9 - 73.3 kg",
+    null
+   ],
+   "pc": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2023-12-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 8,
+  "height": 85,
+  "position": "auto",
+  "hc": 44,
+  "muac": 12,
+  "age": "3 años, 0 meses y 0 días",
+  "adjHeight": 85,
+  "bmi": 11.07,
+  "expected": {
+   "pe": [
+    -4.35,
+    0.000680062623344086,
+    "Peso para la edad: Desnutrición severa / Peso muy bajo (<-3 DE)",
+    false,
+    "12.2 - 15.8 kg",
+    null
+   ],
+   "te": [
+    -2.64,
+    0.413346230954128,
+    "Talla baja para la edad o retraso en talla para la edad (<-2 DE)",
+    false,
+    "91.2 - 98.9 cm",
+    null
+   ],
+   "pt": [
+    -4.11,
+    0.00199059251065597,
+    "Peso para la talla: Desnutrición severa (<-3 DE)",
+    false,
+    "10.4 - 12.5 kg",
+    null
+   ],
+   "imc": [
+    -4.1,
+    0.00208445014094007,
+    "IMC para la edad: Delgadez (< -2 DE) *<5a*",
+    false,
+    "10.2 - 12.1 kg",
+    null
+   ],
+   "pc": [
+    -3.19,
+    0.0703849053222899,
+    "Factor de riesgo para el neurodesarrollo (< -2 DE)",
+    false,
+    "47.1 - 49.9 cm",
+    null
+   ],
+   "pb": [
+    -3.24,
+    0.0600509265322619,
+    "Desnutrición aguda severa (<-3 DE)",
+    false,
+    "14.4 - 17 cm",
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2022-12-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 30,
+  "height": 98,
+  "position": "auto",
+  "hc": 52,
+  "muac": 18,
+  "age": "4 años, 0 meses y 0 días",
+  "adjHeight": 98,
+  "bmi": 31.24,
+  "expected": {
+   "pe": [
+    4.32,
+    99.999216540812,
+    "Peso adecuado para la edad (>= -1 DE)",
+    true,
+    "14 - 18.5 kg",
+    null
+   ],
+   "te": [
+    -1.1,
+    13.6024005652778,
+    "Riesgo de talla baja para la edad (>= -2 a < -1 DE)",
+    false,
+    "98.4 - 107 cm",
+    null
+   ],
+   "pt": [
+    8.69,
+    100,
+    "Peso para la talla: Obesidad (>+3 DE)",
+    false,
+    "13.4 - 16.1 kg",
+    "Valor biológicamente improbable: verifique los datos"
+   ],
+   "imc": [
+    8.18,
+    100,
+    "IMC para la edad: Obesidad (> +3 DE) *<5a*",
+    false,
+    "13.4 - 16.1 kg",
+    "Valor biológicamente improbable: verifique los datos"
+   ],
+   "pc": [
+    1.88,
+    96.9884361874534,
+    "Normal (-2 a +2 DE)",
+    true,
+    "47.9 - 50.8 cm",
+    null
+   ],
+   "pb": [
+    1.15,
+    87.4379798432246,
+    "Adecuado para la edad (>= -1 DE)",
+    false,
+    "14.9 - 17.8 cm",
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2026-11-08",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 3.0,
+  "height": 52,
+  "position": "auto",
+  "hc": 35,
+  "muac": null,
+  "age": "0 años, 1 meses y 10 días",
+  "adjHeight": 52,
+  "bmi": 11.09,
+  "expected": {
+   "pe": [
+    -3.46,
+    0.0267043641311256,
+    "Peso para la edad: Desnutrición severa / Peso muy bajo (<-3 DE)",
+    false,
+    "4.3 - 5.5 kg",
+    null
+   ],
+   "te": [
+    -2.02,
+    2.14413483239037,
+    "Talla baja para la edad o retraso en talla para la edad (<-2 DE)",
+    false,
+    "54 - 57.9 cm",
+    null
+   ],
+   "pt": [
+    -2.69,
+    0.361408825383824,
+    "Peso para la talla: Desnutrición moderada (-3 a -2 DE)",
+    false,
+    "3.5 - 4.1 kg",
+    null
+   ],
+   "imc": [
+    -3.6,
+    0.0157998879572503,
+    "IMC para la edad: Delgadez (< -2 DE) *<5a*",
+    false,
+    "3.8 - 4.6 kg",
+    null
+   ],
+   "pc": [
+    -2.51,
+    0.610501361506482,
+    "Factor de riesgo para el neurodesarrollo (< -2 DE)",
+    false,
+    "36.8 - 39.1 cm",
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2025-12-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 7.0,
+  "height": 76,
+  "position": "auto",
+  "hc": 44,
+  "muac": null,
+  "age": "1 años, 0 meses y 0 días",
+  "adjHeight": 76,
+  "bmi": 12.12,
+  "expected": {
+   "pe": [
+    -2.05,
+    2.01746149500536,
+    "Peso para la edad: Desnutrición moderada / Peso bajo (-3 a -2 DE)",
+    false,
+    "7.9 - 10.1 kg",
+    null
+   ],
+   "te": [
+    0.77,
+    78.0824762503065,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "71.4 - 76.6 cm",
+    null
+   ],
+   "pt": [
+    -3.35,
+    0.0398547462475095,
+    "Peso para la talla: Desnutrición severa (<-3 DE)",
+    false,
+    "8.5 - 10.2 kg",
+    null
+   ],
+   "imc": [
+    -3.55,
+    0.0191355379060518,
+    "IMC para la edad: Delgadez (< -2 DE) *<5a*",
+    false,
+    "8.7 - 10.3 kg",
+    null
+   ],
+   "pc": [
+    -0.66,
+    25.5331726568478,
+    "Normal (-2 a +2 DE)",
+    true,
+    "43.5 - 46.3 cm",
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Falta un dato de entrada",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2008-07-18",
+  "date": "2026-12-18",
+  "sex": "F",
+  "weight": 55,
+  "height": 162,
+  "position": "auto",
+  "hc": null,
+  "muac": null,
+  "age": "18 años, 5 meses y 0 días",
+  "adjHeight": 162,
+  "bmi": 20.96,
+  "expected": {
+   "pe": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "te": [
+    -0.17,
+    43.2465553636972,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "156.5 - 169.7 cm",
+    null
+   ],
+   "pt": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "imc": [
+    -0.12,
+    45.0666511840132,
+    "IMC adecuado para la edad (>= -1 a <= +1 DE)",
+    true,
+    "48.9 - 65.2 kg",
+    null
+   ],
+   "pc": [
+    null,
+    null,
+    "Edad fuera de rango (0 a 60 meses)",
+    false,
+    null,
+    null
+   ],
+   "pb": [
+    null,
+    null,
+    "Edad fuera de rango (3 a 60 meses)",
+    false,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "dob": "2024-12-15",
+  "date": "2026-12-18",
+  "sex": "M",
+  "weight": 9.0,
+  "height": 92.5,
+  "position": "auto",
+  "hc": 46,
+  "muac": 14,
+  "age": "2 años, 0 meses y 3 días",
+  "adjHeight": 92.5,
+  "bmi": 10.52,
+  "expected": {
+   "pe": [
+    -2.64,
+    0.409854448271612,
+    "Peso para la edad: Desnutrición moderada / Peso bajo (-3 a -2 DE)",
+    false,
+    "10.9 - 13.6 kg",
+    null
+   ],
+   "te": [
+    1.74,
+    95.8752987076743,
+    "Talla adecuada para la edad (DE >= -1)",
+    true,
+    "84.1 - 90.2 cm",
+    null
+   ],
+   "pt": [
+    -5.03,
+    2.43943589940829e-05,
+    "Peso para la talla: Desnutrición severa (<-3 DE)",
+    false,
+    "12.4 - 14.6 kg",
+    "Valor biológicamente improbable: verifique los datos"
+   ],
+   "imc": [
+    -5.54,
+    1.5049368141538e-06,
+    "IMC para la edad: Delgadez (< -2 DE) *<5a*",
+    false,
+    "12.7 - 14.8 kg",
+    "Valor biológicamente improbable: verifique los datos"
+   ],
+   "pc": [
+    -1.66,
+    4.83416012580205,
+    "Normal (-2 a +2 DE)",
+    true,
+    "46.9 - 49.6 cm",
+    null
+   ],
+   "pb": [
+    -1.03,
+    15.1777892744361,
+    "Riesgo de desnutrición aguda (-2 a -1 DE)",
+    false,
+    "14 - 16.4 cm",
+    null
+   ]
+  }
+ }
+]

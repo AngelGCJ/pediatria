@@ -1,0 +1,370 @@
+{
+ "weight": 20,
+ "rows": [
+  {
+   "row": 3,
+   "label": "Acetaminofén 100 mg / ml, Gotas",
+   "text": "Acetaminofén 100 mg / ml, Gotas, frasco de 30 cc: tomar 2.5 cc VO cada 6 horas (aprox. 12.5 mg/Kg/dosis). Fórmula por 2 frascos para 5 días."
+  },
+  {
+   "row": 4,
+   "label": "Acetaminofén 120 mg / 5 ml, Jarabe",
+   "text": "Acetaminofén 120 mg / 5 ml, Jarabe, frasco de 120 cc: tomar 10.5 cc VO cada 6 horas (aprox. 12.6 mg/Kg/dosis). Fórmula por 2 frascos para 5 días."
+  },
+  {
+   "row": 5,
+   "label": "Acetaminofén 150 mg / 5 ml, Jarabe",
+   "text": "Acetaminofén 150 mg / 5 ml, Jarabe, frasco de 60 cc: tomar 8.5 cc VO cada 6 horas (aprox. 12.8 mg/Kg/dosis). Fórmula por 3 frascos para 5 días."
+  },
+  {
+   "row": 6,
+   "label": "Acetaminofén 160 mg / 5 ml, Jarabe",
+   "text": "Acetaminofén 160 mg / 5 ml, Jarabe, frasco de 90 cc: tomar 8 cc VO cada 6 horas (aprox. 12.8 mg/Kg/dosis). Fórmula por 2 frascos para 5 días."
+  },
+  {
+   "row": 7,
+   "label": "Acetaminofén 325 mg + Tramadol 37.5 mg / 5 mL, Jarabe",
+   "text": "Acetaminofén 325 mg + Tramadol 37.5 mg / 5 mL, Jarabe, frasco de 120 cc: Tomar 4 cc VO cada 6 horas (aprox. 1.5 mg/Kg/dosis de tramadol, y aprox. 13 mg/Kg/dosis de ACT). Fórmula por 1 frascos para 5 días."
+  },
+  {
+   "row": 8,
+   "label": "Naproxeno 150 mg / 5 ml, Suspensión oral",
+   "text": "Naproxeno 150 mg / 5 ml, Suspensión oral, frasco de 80 cc: Tomar 4 cc VO cada 8 horas (aprox. 6 mg/Kg/dosis). Fórmula por 1 frascos para 5 días."
+  },
+  {
+   "row": 14,
+   "label": "NAC bacteriana empírica",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 18 cc cada 12 horas (aprox. 90 mg/Kg/dosis para 1800 mg/día). Fórmula por 4 frascos para 5 días."
+  },
+  {
+   "row": 15,
+   "label": "NAC H. Influenzae leve",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 11.5 cc cada 8 horas (aprox. 86.3 mg/Kg/dosis para 1725 mg/día). Fórmula por 4 frascos para 5 días."
+  },
+  {
+   "row": 16,
+   "label": "NAC Estreptococo grupo A leve",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 12.5 cc cada 12 horas (aprox. 62.5 mg/Kg/dosis para 1250 mg/día). Fórmula por 3 frascos para 5 días."
+  },
+  {
+   "row": 17,
+   "label": "NAC Neumococo leve MIC < 2 (c/12h)",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 18 cc cada 12 horas (aprox. 90 mg/Kg/dosis para 1800 mg/día). Fórmula por 4 frascos para 5 días."
+  },
+  {
+   "row": 18,
+   "label": "NAC Neumococo leve MIC < 2 (c/8h)",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 6 cc cada 8 horas (aprox. 45 mg/Kg/dosis para 900 mg/día). Fórmula por 2 frascos para 5 días."
+  },
+  {
+   "row": 19,
+   "label": "NAC Neumococo leve MIC = 2",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 12.5 cc cada 8 horas (aprox. 93.8 mg/Kg/dosis para 1875 mg/día). Fórmula por 5 frascos para 5 días."
+  },
+  {
+   "row": 20,
+   "label": "OMA Dosis típica",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 6 cc cada 8 horas (aprox. 45 mg/Kg/dosis para 900 mg/día). Fórmula por 4 frascos para 10 días."
+  },
+  {
+   "row": 21,
+   "label": "OMA Dosis alta",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 11.5 cc cada 8 horas (aprox. 86.3 mg/Kg/dosis para 1725 mg/día). Fórmula por 6 frascos para 7 días."
+  },
+  {
+   "row": 22,
+   "label": "Faringitis / Amigdalitis",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 10 cc cada 12 horas (aprox. 50 mg/Kg/dosis para 1000 mg/día). Fórmula por 5 frascos para 10 días."
+  },
+  {
+   "row": 23,
+   "label": "Rinosinusitis aguda bacteriana dosis típica",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 9 cc cada 12 horas (aprox. 45 mg/Kg/dosis para 900 mg/día). Fórmula por 4 frascos para 10 días."
+  },
+  {
+   "row": 24,
+   "label": "Rinosinusitis aguda bacteriana dosis alta",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 17 cc cada 12 horas (aprox. 85 mg/Kg/dosis para 1700 mg/día). Fórmula por 8 frascos para 10 días."
+  },
+  {
+   "row": 25,
+   "label": "IVU c/12h",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 15 cc cada 12 horas (aprox. 75 mg/Kg/dosis para 1500 mg/día). Fórmula por 5 frascos para 7 días."
+  },
+  {
+   "row": 26,
+   "label": "IVU c/8h",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 10 cc cada 8 horas (aprox. 75 mg/Kg/dosis para 1500 mg/día). Fórmula por 5 frascos para 7 días."
+  },
+  {
+   "row": 27,
+   "label": "Cistitis no complicada",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 5 cc cada 8 horas (aprox. 37.5 mg/Kg/dosis para 750 mg/día). Fórmula por 2 frascos para 5 días."
+  },
+  {
+   "row": 28,
+   "label": "Artritis séptica y osteomielitis",
+   "text": "Amoxicilina 250 mg / 5 mL, Suspensión oral, frasco de 45 cc: Tomar 13.5 cc cada 8 horas (aprox. 101.3 mg/Kg/dosis para 2025 mg/día). Fórmula por 13 frascos para 14 días."
+  },
+  {
+   "row": 34,
+   "label": "Amebiasis (Entamoeba histolytica) y Dientamebiasis (Dientamoeba fragilis)",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 5.5 cc cada 8 horas (aprox. 41.3 mg/Kg/dosis para 825 mg/día). Fórmula por 2 frascos para 10 días."
+  },
+  {
+   "row": 35,
+   "label": "Balantidiasis (Balantidium coli)",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 5.5 cc cada 8 horas (aprox. 41.3 mg/Kg/dosis para 825 mg/día). Fórmula por 1 frascos para 5 días."
+  },
+  {
+   "row": 36,
+   "label": "Giardiasis (Giardia duodenalis)",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 2 cc cada 8 horas (aprox. 15 mg/Kg/dosis para 300 mg/día). Fórmula por 1 frascos para 7 días."
+  },
+  {
+   "row": 37,
+   "label": "Colitis pseudomembranosa (Clostridioides difficile)",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 4 cc cada 8 horas (aprox. 30 mg/Kg/dosis para 600 mg/día). Fórmula por 1 frascos para 10 días."
+  },
+  {
+   "row": 38,
+   "label": "Sobrecrecimiento bacteriano del intestino delgado",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 2 cc cada 12 horas (aprox. 10 mg/Kg/dosis para 200 mg/día). Fórmula por 1 frascos para 7 días."
+  },
+  {
+   "row": 39,
+   "label": "Colitis ulcerosa, pouchitis",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 3.5 cc cada 8 horas (aprox. 26.3 mg/Kg/dosis para 525 mg/día). Fórmula por 2 frascos para 14 días."
+  },
+  {
+   "row": 40,
+   "label": "Tricomoniasis (Trichomonas vaginalis)",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 6 cc cada 8 horas (aprox. 45 mg/Kg/dosis para 900 mg/día). Fórmula por 2 frascos para 7 días."
+  },
+  {
+   "row": 41,
+   "label": "Vaginosis bacteriana (Gardnerella vaginalis, Prevotella o Mobiluncus)",
+   "text": "Metronidazol Suspensión Oral 5 g / 100 mL, frasco de 120 cc: Tomar 2.5 cc cada 8 horas (aprox. 18.8 mg/Kg/dosis para 375 mg/día). Fórmula por 1 frascos para 7 días."
+  },
+  {
+   "row": 46,
+   "label": "Enfermedad por arañazo de gato (Bartonella henselae)",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) el día 1, después 2.5 cc (aprox. 5 mg/Kg - máx. 250 mg) diaria hasta completar 5 días. Fórmula por 1 frascos para esquema de 5 días"
+  },
+  {
+   "row": 49,
+   "label": "Diarrea por Campylobacter",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) diaria durante 3 días. Fórmula por 1 frascos para esquema de 3 días"
+  },
+  {
+   "row": 52,
+   "label": "Shigelosis sin VIH: esquema de 5 días",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 6 cc (aprox. 12 mg/Kg - máx. 500 mg) el día 1, después 6 mg/kg/dosis diarios hasta 5 días. Fórmula por 2 frascos para esquema de 5 días"
+  },
+  {
+   "row": 53,
+   "label": "Chancroide (Haemophilus ducreyi)",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 10 cc (aprox. 20 mg/Kg - máx. 1000 mg) en dosis única. Fórmula por 1 frascos para dosis única"
+  },
+  {
+   "row": 56,
+   "label": "Faringitis o amigdalitis por estreptococo del grupo A",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 6 cc (aprox. 12 mg/Kg - máx. 500 mg) diaria durante 5 días. Fórmula por 2 frascos para esquema de 5 días"
+  },
+  {
+   "row": 57,
+   "label": "Fiebre tifoidea (Salmonella Typhi o Salmonella Paratyphi)",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) diaria durante 7 días. Fórmula por 3 frascos para esquema de 7 días"
+  },
+  {
+   "row": 59,
+   "label": "Babesiosis leve o moderada",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) el día 1, después 2.5 cc (aprox. 5 mg/Kg - máx. 250 mg) diaria. Fórmula por 2 frascos para esquema de 10 días"
+  },
+  {
+   "row": 60,
+   "label": "Babesiosis grave. Inicio: 10 mg/Kg IV Día",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) diaria para completar 10 días. Fórmula por 3 frascos para 7 días VO, y completar 10 días de manejo"
+  },
+  {
+   "row": 61,
+   "label": "Tos ferina en lactantes de 1 a menos de 6 meses",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) diaria durante 5 días. Fórmula por 2 frascos para esquema de 5 días"
+  },
+  {
+   "row": 62,
+   "label": "*NAC GRAVE*: 10 mg/Kg IV diaria durante al menos 2 días, luego 5 cc (aprox. 10 mg/Kg - máx. 500 mg) oral diaria para completar 5 días. O 2.5 cc (aprox. 5 mg/Kg - máx. 250 mg) diaria durante 3 días",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 10 mg/Kg IV diaria durante al menos 2 días, luego 5 cc (aprox. 10 mg/Kg - máx. 500 mg) diaria durante 3 días. Fórmula por 1 frascos para 3 días adicionales VO"
+  },
+  {
+   "row": 63,
+   "label": "Asma mal controlada",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) por dosis, tres veces por semana. Fórmula por 4 frascos para 1 mes"
+  },
+  {
+   "row": 65,
+   "label": "Infección gonocócica no complicada",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 2.000 mg (50 cc) por vía oral en dosis única, en combinación con gentamicina IM. Fórmula por 4 frascos para dosis única"
+  },
+  {
+   "row": 66,
+   "label": "Quimioprofilaxis de enfermedad meningocócica",
+   "text": "Azitromicina 200 mg / 5 mL, Suspensión oral, 5 cc (aprox. 10 mg/Kg - máx. 500 mg) en dosis única. Fórmula por 1 frascos para dosis única"
+  },
+  {
+   "row": 70,
+   "label": "Loiasis",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar medio frasco cada 12 horas. Fórmula por 21 frascos para 21 días."
+  },
+  {
+   "row": 71,
+   "label": "Anquilostomiasis intestinal, lactantes ≥3 meses",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar medio frasco, dosis única, fórmula por un frasco."
+  },
+  {
+   "row": 72,
+   "label": "Estrongiloidiasis",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 7 frascos para 7 días."
+  },
+  {
+   "row": 73,
+   "label": "Toxocariasis",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 5 frascos para 5 días."
+  },
+  {
+   "row": 74,
+   "label": "Triquinelosis",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 10 frascos para 10 días."
+  },
+  {
+   "row": 75,
+   "label": "Gnatostomiasis cutánea",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 21 frascos para 21 días."
+  },
+  {
+   "row": 76,
+   "label": "Ascariasis y anquilostomiasis intestinal en < 2 años",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar medio frasco hoy y medio frasco en 15 días, fórmula por un frasco (el medicamento se conserva hasta 1 mes)."
+  },
+  {
+   "row": 77,
+   "label": "Ascariasis y anquilostomiasis intestinal en >2 años, Enterobiasis (oxuriasis), y Tricuriasis (esquema alternativo; combinar con ivermectina o moxidectina)",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco hoy y un frasco en 15 días, fórmula por dos frascos."
+  },
+  {
+   "row": 78,
+   "label": "Larva migrans cutánea por uncinarias (anquilostomas), mayores de 2 años, y Tricuriasis (Si infestación intensa, doble de días. Combinar con ivermectina)",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día por 3 días, fórmula por 3 frascos."
+  },
+  {
+   "row": 79,
+   "label": "Capilariasis",
+   "text": "Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día por 10 días, fórmula por 10 frascos."
+  },
+  {
+   "row": 81,
+   "label": "Larva migrans cutánea por uncinarias (anquilostomas), de 2 meses a 2 años",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 10 cc cada 24 horas (aprox. 10 mg/Kg/dosis para 200 mg/día). Fórmula por 2 frascos para 3 días."
+  },
+  {
+   "row": 82,
+   "label": "Giardiasis",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 12.5 cc cada 24 horas (aprox. 12.5 mg/Kg/dosis para 250 mg/día). Fórmula por 4 frascos para 5 días."
+  },
+  {
+   "row": 83,
+   "label": "Distomatosis hepática (clonorquiasis u opistorquiasis)",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 10 cc cada 24 horas (aprox. 10 mg/Kg/dosis para 200 mg/día). Fórmula por 4 frascos para 7 días."
+  },
+  {
+   "row": 84,
+   "label": "Neurocisticercosis parenquimatosa (T. solium - tenia porcina)",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 7.5 cc cada 24 horas (aprox. 7.5 mg/Kg/dosis para 150 mg/día). Fórmula por 4 frascos para 10 días."
+  },
+  {
+   "row": 85,
+   "label": "Microsporidiosis",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 7.5 cc cada 24 horas (aprox. 7.5 mg/Kg/dosis para 150 mg/día). Fórmula por 6 frascos para 14 días."
+  },
+  {
+   "row": 86,
+   "label": "Baylisascaris procyonis",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 9 cc cada 12 horas (aprox. 18 mg/Kg/dosis para 360 mg/día). Fórmula por 13 frascos para 14 días."
+  },
+  {
+   "row": 87,
+   "label": "Hidatidosis (E. granulosus - uncinaria canina)",
+   "text": "Albendazol 400 mg / 20 mL, Solución oral: Tomar 6.5 cc cada 24 horas (aprox. 6.5 mg/Kg/dosis para 130 mg/día). Fórmula por 10 frascos para 30 días."
+  },
+  {
+   "row": 90,
+   "label": "Mansonelosis (Mansonella ozzardi y Mansonella streptocerca)",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 15 gotas (aprox. 150 mcg/Kg) dosis única. Fórmula por 1 frascos."
+  },
+  {
+   "row": 91,
+   "label": "Ascariasis",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 18 gotas (aprox. 175 mcg/Kg) dosis única. Fórmula por 1 frascos."
+  },
+  {
+   "row": 92,
+   "label": "Larva migrans cutánea por anquilostomas",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 20 gotas (aprox. 200 mcg/Kg) dosis única. Fórmula por 1 frascos."
+  },
+  {
+   "row": 93,
+   "label": "Pediculosis púbica",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 25 gotas (aprox. 250 mcg/Kg) hoy y repetir en 14 días. Fórmula por 1 frascos."
+  },
+  {
+   "row": 94,
+   "label": "Escabiosis (sarna)",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 20 gotas (aprox. 200 mcg/Kg) hoy y repetir en 14 días. Fórmula por 1 frascos."
+  },
+  {
+   "row": 95,
+   "label": "Pediculosis capitis (piojos de la cabeza)",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 30 gotas (aprox. 300 mcg/Kg) hoy y repetir en 14 días. Fórmula por 1 frascos."
+  },
+  {
+   "row": 96,
+   "label": "Tricuriasis, combinado con albendazol, esquema alternativo de dosis única",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 30 gotas (aprox. 300 mcg/Kg) dosis única. Fórmula por 1 frascos."
+  },
+  {
+   "row": 97,
+   "label": "Tricuriasis, combinado con albendazol, esquema preferido de 3 días",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 20 gotas (aprox. 200 mcg/Kg) cada día por 3 días. Fórmula por 1 frascos."
+  },
+  {
+   "row": 98,
+   "label": "Estrongiloidiasis no complicada",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 20 gotas (aprox. 200 mcg/Kg) cada día por 2 días. Fórmula por 1 frascos."
+  },
+  {
+   "row": 99,
+   "label": "Gnathostomiasis cutánea",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 15 gotas (aprox. 150 mcg/Kg) cada día por 2 días. Fórmula por 1 frascos."
+  },
+  {
+   "row": 100,
+   "label": "Estrongiloidiasis diseminada o hiperinfección",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 20 gotas (aprox. 200 mcg/Kg) por 14 días. Fórmula por 2 frascos."
+  },
+  {
+   "row": 101,
+   "label": "Oncocercosis (Onchocerca volvulus)",
+   "text": "Ivermectina 6 mg/mL (0.6%), Gotero de 5 mL, Tomar 15 gotas (aprox. 150 mcg/Kg) dosis única (requiere repetir cada 3 meses). Fórmula por 1 frascos."
+  },
+  {
+   "row": 104,
+   "label": "Infección gastrointestinal o genitourinaria",
+   "text": "Ampicilina 250 mg / 5 mL, Suspensión oral, 10 cc cada 6 horas (100 mg/Kg/día), Fórmula por 7 frascos, para 10 días"
+  },
+  {
+   "row": 105,
+   "label": "Infección del tracto respiratorio",
+   "text": "Ampicilina 250 mg / 5 mL, Suspensión oral, 5 cc cada 6 horas (50 mg/Kg/día), Fórmula por 4 frascos, para 10 días"
+  }
+ ]
+}

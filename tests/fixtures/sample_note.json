@@ -1,0 +1,22 @@
+{
+ "today": "2026-12-18",
+ "state": {
+  "dob": "2014-12-16",
+  "weeks": "40",
+  "sex": "F",
+  "caregiver": "Maria Perez (madre)",
+  "weight": "34",
+  "height": "147",
+  "hc": "52",
+  "muac": "18",
+  "sbp": "90",
+  "dbp": "70",
+  "hr": "88",
+  "rr": "21",
+  "position": "auto"
+ },
+ "note": "Paciente Femenino de 12 años de edad. Asiste acompañado por Maria Perez (madre) a valoración integral de promoción y prevención de primera infancia (crecimiento y desarrollo). Cuidador refiere paciente asintomático, sin fiebre persistente, pérdida de peso, diarrea, vómito u otros síntomas gastrointestinales, con deposiciones positivas, sin tos u otros síntomas respiratorios, sin síntomas urinarios, con diuresis positivas, sin pérdida de la conciencia, episodios convulsivos en los últimos 15 días, sin signos neurológicos de alarma, con adecuada tolerancia a la vía oral y adecuado patrón de sueño. \n\nSin antecedentes perinatales y neonatales (adecuado peso al nacer, edad gestacional a término, no hospitalización neonatal, no patología perinatal), Sin antecedentes personales médicos, hospitalarios, quirúrgicos, farmacológicos, alérgicos ni transfusionales, No exposición a humo de tabaco. Antecedentes familiares sin patologías relevantes. No se identifican otros factores de riesgo.\n\nAl examen físico paciente en buenas condiciones generales, colaborador, con adecuada interacción con el examinador, alerta, activo, reactivo, afebril, hidratado, hemodinámicamente estable, sin dificultad respiratoria, normosaturado, con adecuada higiene y presentación personal, sin signos de maltrato, sin otros hallazgos positivos al examen físico. Genitales revisados en presencia del cuidador sin alteraciones.\n\nPeso 34 kg, talla 147 cm, IMC 15.73 kg/m². Talla adecuada para la edad (DE >= -1), Z-score -0.62 y percentil 26.7. IMC para la edad: Riesgo de delgadez (>= -2 a < -1 DE), Z-score -1.13 y percentil 12.9. Rango esperado (-1 a +1 DE): 34.5 - 45 kg.\n\nSegún su sexo, edad y talla (147 cm - p10) sus percentiles de tensión arterial son: p50(102/61), p90(115/75), p95(119/78), p95+12(131/90). La tensión arterial actual es de 90/70(77), En rango de Normalidad (<p90). Frecuencia cardíaca actual: 88 lpm (normocardia). Rango normal para la edad: 62 a 96 lpm. Frecuencia respiratoria actual: 21 rpm (normal). Rango normal para la edad: 15 a 21 rpm.\n\nPrácticas alimentarias acordes con la edad: alimentación variada y balanceada (proteínas de origen animal y vegetal, carbohidratos, grasas insaturadas), con alimentos ricos en hierro, calcio y vitamina D, agua como bebida principal y moderación de sal y azúcar",
+ "bpText": "90/70(77) mmHg",
+ "hrRange": "62 a 96 lpm",
+ "rrRange": "15 a 21 rpm"
+}

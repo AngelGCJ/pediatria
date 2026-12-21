@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro pediátrico</title>
+  <meta name="description" content="Calculadora pediátrica: antropometría OMS, signos vitales, desarrollo EAD-3 y dosis de jarabes. Los datos no salen del navegador.">
+  <meta name="color-scheme" content="light dark">
+  <script>try { var th = localStorage.getItem('pedi.theme'); if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th); } catch (e) {}</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230e5f63%22/%3E%3Cg fill=%22%23fff%22%3E%3Cellipse cx=%2216%22 cy=%228.6%22 rx=%224%22 ry=%225.2%22/%3E%3Cellipse cx=%2216%22 cy=%228.6%22 rx=%224%22 ry=%225.2%22 transform=%22rotate(72 16 16)%22/%3E%3Cellipse cx=%2216%22 cy=%228.6%22 rx=%224%22 ry=%225.2%22 transform=%22rotate(144 16 16)%22/%3E%3Cellipse cx=%2216%22 cy=%228.6%22 rx=%224%22 ry=%225.2%22 transform=%22rotate(216 16 16)%22/%3E%3Cellipse cx=%2216%22 cy=%228.6%22 rx=%224%22 ry=%225.2%22 transform=%22rotate(288 16 16)%22/%3E%3C/g%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%223.6%22 fill=%22%23f3b63f%22/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e5f63"/><g fill="#fff"><ellipse cx="16" cy="8.6" rx="4" ry="5.2"/><ellipse cx="16" cy="8.6" rx="4" ry="5.2" transform="rotate(72 16 16)"/><ellipse cx="16" cy="8.6" rx="4" ry="5.2" transform="rotate(144 16 16)"/><ellipse cx="16" cy="8.6" rx="4" ry="5.2" transform="rotate(216 16 16)"/><ellipse cx="16" cy="8.6" rx="4" ry="5.2" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="3.6" fill="#f3b63f"/></svg>
+      <div>
+      <h1 data-i18n="app.title">Registro pediátrico</h1>
+      <p data-i18n="app.subtitle">Antropometría OMS, signos vitales, desarrollo y dosis de jarabes</p>
+      </div>
+    </div>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Tema / Theme" id="themeSwitch">
+        <button type="button" data-theme-set="auto" aria-pressed="true" data-i18n="theme.auto">Auto</button>
+        <button type="button" data-theme-set="light" aria-pressed="false" data-i18n="theme.light">Claro</button>
+        <button type="button" data-theme-set="dark" aria-pressed="false" data-i18n="theme.dark">Oscuro</button>
+      </div>
+      <div class="seg" role="group" aria-label="Idioma / Language" id="langSwitch">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="btn ghost" id="btnNew" data-i18n="btn.new">Nuevo paciente</button>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" id="tabs">
+    <button role="tab" id="t-record" aria-controls="tab-record" aria-selected="true" data-tab="record"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-i18n="tab.record">Antropometría y SV</span></button>
+    <button role="tab" id="t-ead" aria-controls="tab-ead" aria-selected="false" data-tab="ead"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg><span data-i18n="tab.ead">EAD-3</span></button>
+    <button role="tab" id="t-dose" aria-controls="tab-dose" aria-selected="false" data-tab="dose"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="8" height="18" rx="3"/><path d="M8 10h8"/></svg><span data-i18n="tab.dose">Dosis</span></button>
+    <button role="tab" id="t-vale" aria-controls="tab-vale" aria-selected="false" data-tab="vale"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg><span data-i18n="tab.vale">VALE</span></button>
+    <button role="tab" id="t-mchat" aria-controls="tab-mchat" aria-selected="false" data-tab="mchat"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg><span data-i18n="tab.mchat">m-CHAT</span></button>
+    <button role="tab" id="t-more" aria-controls="tab-more" aria-selected="false" data-tab="more"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span data-i18n="tab.more">Más</span></button>
+  </nav>
+</header>
+
+<main>
+  <!-- ============================== REGISTRO ============================== -->
+  <section id="tab-record" class="tabpanel" role="tabpanel" aria-labelledby="t-record">
+    <div class="layout">
+      <form id="form" class="inputs" autocomplete="off" onsubmit="return false">
+        <p class="privacy" data-i18n="privacy"></p>
+
+        <fieldset>
+          <legend data-i18n="sec.general">Datos generales</legend>
+          <div class="grid2">
+            <label class="fld"><span data-i18n="f.dob">Fecha de nacimiento</span>
+              <input type="date" name="dob" required></label>
+            <label class="fld"><span data-i18n="f.date">Fecha de la consulta</span>
+              <input type="date" name="date"><small data-i18n="f.date.hint">Vacía = hoy</small></label>
+            <label class="fld"><span data-i18n="f.sex">Sexo</span>
+              <select name="sex">
+                <option value="" data-i18n="sex.none">Seleccione</option>
+                <option value="F" data-i18n="sex.F">Femenino</option>
+                <option value="M" data-i18n="sex.M">Masculino</option>
+              </select></label>
+            <label class="fld"><span data-i18n="f.weeks">Semanas al nacimiento</span>
+              <input type="text" inputmode="decimal" name="weeks" placeholder="40"><small data-i18n="f.weeks.hint"></small></label>
+          </div>
+          <label class="fld"><span data-i18n="f.caregiver">Acompañante</span>
+            <input type="text" name="caregiver" data-i18n-ph="f.caregiver.ph" maxlength="120"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="sec.anthro">Antropometría</legend>
+          <div class="grid2">
+            <label class="fld"><span data-i18n="f.weight">Peso (kg)</span><input type="text" inputmode="decimal" name="weight"></label>
+            <label class="fld"><span data-i18n="f.height">Talla o longitud (cm)</span><input type="text" inputmode="decimal" name="height"></label>
+            <label class="fld"><span data-i18n="f.hc">Perímetro cefálico (cm)</span><input type="text" inputmode="decimal" name="hc"></label>
+            <label class="fld"><span data-i18n="f.muac">Perímetro braquial (cm)</span><input type="text" inputmode="decimal" name="muac"></label>
+          </div>
+          <label class="fld"><span data-i18n="f.position">Posición al medir</span>
+            <select name="position">
+              <option value="auto" data-i18n="pos.auto">Automática</option>
+              <option value="lying" data-i18n="pos.lying">Acostado</option>
+              <option value="standing" data-i18n="pos.standing">De pie</option>
+            </select></label>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="sec.vitals">Signos vitales</legend>
+          <div class="grid2">
+            <label class="fld"><span data-i18n="f.sbp">PA sistólica</span><input type="text" inputmode="numeric" name="sbp"></label>
+            <label class="fld"><span data-i18n="f.dbp">PA diastólica</span><input type="text" inputmode="numeric" name="dbp"></label>
+            <label class="fld"><span data-i18n="f.hr">FC (lpm)</span><input type="text" inputmode="numeric" name="hr"></label>
+            <label class="fld"><span data-i18n="f.rr">FR (rpm)</span><input type="text" inputmode="numeric" name="rr"></label>
+          </div>
+        </fieldset>
+
+      </form>
+
+      <div class="outputs" id="results" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============================== DESARROLLO ============================== -->
+  <section id="tab-ead" class="tabpanel" role="tabpanel" aria-labelledby="t-ead" hidden>
+    <div class="layout">
+      <form class="inputs" autocomplete="off" onsubmit="return false" id="eadForm">
+        <fieldset>
+          <legend data-i18n="sec.ead">Desarrollo (EAD-3)</legend>
+          <div class="grid2 strip" data-fields="dob,date,weeks"></div>
+          <p class="hint" data-i18n="f.pd">Puntuación directa (PD)</p>
+          <div class="grid2" id="pdFields"></div>
+        </fieldset>
+      </form>
+      <div class="outputs">
+        <div id="eadResults" aria-live="polite"></div>
+        <section class="notebox" id="eadNoteBox">
+          <div class="noterow"><h2 data-i18n="ead.report">Informe para la historia clínica</h2><button type="button" class="btn" id="eadCopy" data-i18n="note.copy">Copiar</button></div>
+          <textarea id="eadNote" spellcheck="true"></textarea>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== DOSIS ============================== -->
+  <section id="tab-dose" class="tabpanel" role="tabpanel" aria-labelledby="t-dose" hidden>
+    <div class="dose-head">
+      <label class="fld weight"><span data-i18n="dose.weight">Peso (kg)</span>
+        <input type="text" inputmode="decimal" id="doseWeight"><small data-i18n="dose.weight.hint"></small></label>
+      <p class="hint" data-i18n="dose.disclaimer"></p>
+    </div>
+    <div id="doseBody"></div>
+  </section>
+
+  <!-- ============================== VALE ============================== -->
+  <section id="tab-vale" class="tabpanel" role="tabpanel" aria-labelledby="t-vale" hidden>
+    <div class="grid2 strip card" data-fields="dob,date"></div>
+    <div id="valeBody"></div>
+  </section>
+
+  <!-- ============================== m-CHAT ============================== -->
+  <section id="tab-mchat" class="tabpanel" role="tabpanel" aria-labelledby="t-mchat" hidden>
+    <div class="grid2 strip card" data-fields="dob,date"></div>
+    <div id="mchatBody"></div>
+  </section>
+
+  <!-- ============================== MÁS ============================== -->
+  <section id="tab-more" class="tabpanel" role="tabpanel" aria-labelledby="t-more" hidden>
+    <div class="more">
+      <section class="block" id="riskBlock"></section>
+      <section class="block" id="lmeBlock"></section>
+      <section class="block" id="milestonesBlock"></section>
+      <section class="block" id="linksBlock"></section>
+      <section class="block wide" id="templatesBlock"></section>
+      <section class="block wide" id="snippetsBlock"></section>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p data-i18n="foot.disclaimer"></p>
+  <p data-i18n="foot.credit"></p>
+</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="js/util.js"></script>
+<script src="js/data/lms.js"></script>
+<script src="js/data/bp.js"></script>
+<script src="js/data/vitals-ref.js"></script>
+<script src="js/data/ead.js"></script>
+<script src="js/data/dosing.js"></script>
+<script src="js/data/content.js"></script>
+<script src="js/data/vale.js"></script>
+<script src="js/anthro.js"></script>
+<script src="js/vitals.js"></script>
+<script src="js/ead.js"></script>
+<script src="js/dosing.js"></script>
+<script src="js/notes.js"></script>
+<script src="js/vale.js"></script>
+<script src="js/mchat.js"></script>
+<script src="js/record.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+# -*- coding: utf-8 -*-
+"""English translations of the dosing labels/notes found in the Spanish workbook.
+Keys are the Spanish strings with whitespace normalised (see clean() in extract_data.py)."""
+
+EN = {
+    # bottle-size hints (cell comments of the presentations)
+    'Típicamente de 30 cc': 'Typically 30 mL',
+    'Típicamente de 120 cc o 150 cc': 'Typically 120 mL or 150 mL',
+    'de 60 cc en Macaravita y Pharmasan': '60 mL from Macaravita and Pharmasan',
+    'Típicamente de 90 cc': 'Typically 90 mL',
+    'De 120 cc en Pharmasan': '120 mL from Pharmasan',
+    'De 80 cc en Pharmasan': '80 mL from Pharmasan',
+    'Para espondilitis anquilosante y para artritis idiopática juvenil del doble al triple de esta dosis. espondilitis anquilosante: 15 to 20 mg/kg/day in 2 divided doses; maximum daily dose: 1,500 mg/day artritis idiopática juvenil: 10 to 15 mg/kg/day in 2 divided doses; maximum daily dose: 1,000 mg/day':
+        'For ankylosing spondylitis and juvenile idiopathic arthritis, double to triple this dose. Ankylosing spondylitis: 15 to 20 mg/kg/day in 2 divided doses; maximum daily dose: 1,500 mg/day. Juvenile idiopathic arthritis: 10 to 15 mg/kg/day in 2 divided doses; maximum daily dose: 1,000 mg/day',
+    'Giardiasis': 'Giardiasis',
+    # --- Amoxicilina -------------------------------------------------------
+    'NAC bacteriana empírica': 'Empiric bacterial CAP',
+    'NAC H. Influenzae leve': 'Mild CAP, H. influenzae',
+    'NAC Estreptococo grupo A leve': 'Mild CAP, group A Streptococcus',
+    'NAC Neumococo leve MIC < 2 (c/12h)': 'Mild CAP, pneumococcus MIC < 2 (q12h)',
+    'NAC Neumococo leve MIC < 2 (c/8h)': 'Mild CAP, pneumococcus MIC < 2 (q8h)',
+    'NAC Neumococo leve MIC = 2': 'Mild CAP, pneumococcus MIC = 2',
+    'OMA Dosis típica': 'AOM, standard dose',
+    'OMA Dosis alta': 'AOM, high dose',
+    'Faringitis / Amigdalitis': 'Pharyngitis / tonsillitis',
+    'Rinosinusitis aguda bacteriana dosis típica': 'Acute bacterial rhinosinusitis, standard dose',
+    'Rinosinusitis aguda bacteriana dosis alta': 'Acute bacterial rhinosinusitis, high dose',
+    'IVU c/12h': 'UTI q12h',
+    'IVU c/8h': 'UTI q8h',
+    'Cistitis no complicada': 'Uncomplicated cystitis',
+    'Artritis séptica y osteomielitis': 'Septic arthritis and osteomyelitis',
+    # hints (cell comments)
+    '5 días típicamente, se puede extender a 7 o hasta 10 días': 'Typically 5 days; can be extended to 7 or up to 10 days',
+    '7 días habitualmente, 10 días si menor de 2 años': 'Usually 7 days; 10 days if younger than 2 years',
+    '7 días habitualmente. 10 días en menores de 2 años': 'Usually 7 days; 10 days if younger than 2 years',
+    '10 días': '10 days',
+    'Típicamente 10 días, se puede extender de 14-21': 'Typically 10 days; can be extended to 14-21',
+    '7 a 14 días': '7 to 14 days',
+    '3 a 5 días si cistitis no complicada en >2 años': '3 to 5 days for uncomplicated cystitis in children >2 years',
+    'Son mínimo (contando días IV y VO) de 2 a 3 semanas para artritis séptica y de 3 a 4 semanas para osteomielitis':
+        'At least (counting IV and PO days) 2 to 3 weeks for septic arthritis and 3 to 4 weeks for osteomyelitis',
+    'Se puede hasta 14 días': 'Can be given for up to 14 days',
+    # --- Metronidazol -------------------------------------------------------
+    'Amebiasis (Entamoeba histolytica) y Dientamebiasis (Dientamoeba fragilis)': 'Amebiasis (Entamoeba histolytica) and dientamoebiasis (Dientamoeba fragilis)',
+    'Balantidiasis (Balantidium coli)': 'Balantidiasis (Balantidium coli)',
+    'Giardiasis (Giardia duodenalis)': 'Giardiasis (Giardia duodenalis)',
+    'Colitis pseudomembranosa (Clostridioides difficile)': 'Pseudomembranous colitis (Clostridioides difficile)',
+    'Sobrecrecimiento bacteriano del intestino delgado': 'Small intestinal bacterial overgrowth',
+    'Colitis ulcerosa, pouchitis': 'Ulcerative colitis, pouchitis',
+    'Tricomoniasis (Trichomonas vaginalis)': 'Trichomoniasis (Trichomonas vaginalis)',
+    'Vaginosis bacteriana (Gardnerella vaginalis, Prevotella o Mobiluncus)': 'Bacterial vaginosis (Gardnerella vaginalis, Prevotella or Mobiluncus)',
+    # --- Azitromicina -------------------------------------------------------
+    'Asma mal controlada': 'Poorly controlled asthma',
+    'Babesiosis leve o moderada': 'Mild or moderate babesiosis',
+    'Babesiosis grave': 'Severe babesiosis',
+    'Enfermedad por arañazo de gato (Bartonella henselae)': 'Cat-scratch disease (Bartonella henselae)',
+    'Chancroide (Haemophilus ducreyi), Infección por Chlamydia trachomatis y Cólera (Vibrio cholerae)': 'Chancroid (Haemophilus ducreyi), Chlamydia trachomatis infection and cholera (Vibrio cholerae)',
+    'Diarrea por Campylobacter': 'Campylobacter diarrhea',
+    'Shigelosis sin VIH: esquema de 5 días': 'Shigellosis without HIV: 5-day regimen',
+    'Shigelosis sin VIH: esquema de 3 días': 'Shigellosis without HIV: 3-day regimen',
+    'Infección gonocócica no complicada': 'Uncomplicated gonococcal infection',
+    'Enfermedad de Lyme: eritema migratorio': 'Lyme disease: erythema migrans',
+    'Quimioprofilaxis de enfermedad meningocócica': 'Meningococcal disease chemoprophylaxis',
+    'Otitis media aguda, recurrente o persistente': 'Acute, recurrent or persistent otitis media',
+    'Tos ferina en lactantes de 1 a menos de 6 meses': 'Pertussis in infants 1 to <6 months',
+    'Neumonía atípica presunta o infección confirmada por Chlamydia pneumoniae o Mycoplasma pneumoniae.': 'Presumed atypical pneumonia or confirmed Chlamydia pneumoniae / Mycoplasma pneumoniae infection',
+    'NAC Grave': 'Severe CAP',
+    'Rinosinusitis bacteriana': 'Bacterial rhinosinusitis',
+    'Faringitis o amigdalitis por estreptococo del grupo A': 'Group A streptococcal pharyngitis or tonsillitis',
+    'Fiebre tifoidea (Salmonella Typhi o Salmonella Paratyphi)': 'Typhoid fever (Salmonella Typhi or Paratyphi)',
+    'Fibrosis quística: mantenimiento pulmonar crónico': 'Cystic fibrosis: chronic pulmonary maintenance',
+    # scheme texts
+    '[B] por dosis, tres veces por semana.': '[B] per dose, three times a week.',
+    '[B] el día 1, después [A] diaria.': '[B] on day 1, then [A] daily.',
+    '[B] diaria para completar 10 días.': '[B] daily to complete 10 days.',
+    '[B] el día 1, después [A] diaria hasta completar 5 días.': '[B] on day 1, then [A] daily to complete 5 days.',
+    '[D] en dosis única.': '[D] as a single dose.',
+    '[B] diaria durante 3 días.': '[B] daily for 3 days.',
+    '[C] el día 1, después 6 mg/kg/dosis diarios hasta 5 días.': '[C] on day 1, then 6 mg/kg/dose daily up to 5 days.',
+    '[B] diaria durante 3 días': '[B] daily for 3 days',
+    '2.000 mg (50 cc) por vía oral en dosis única, en combinación con gentamicina IM.': '2,000 mg (50 mL) orally as a single dose, combined with IM gentamicin.',
+    '[B] diaria durante 7 días.': '[B] daily for 7 days.',
+    '[B] en dosis única.': '[B] as a single dose.',
+    '[B] diaria durante 5 días.': '[B] daily for 5 days.',
+    '10 mg/Kg IV diaria durante al menos 2 días, luego [B] diaria durante 3 días.': '10 mg/kg IV daily for at least 2 days, then [B] daily for 3 days.',
+    '[C] diaria durante 5 días.': '[C] daily for 5 days.',
+    '[B] tres veces por semana.': '[B] three times a week.',
+    # extra notes
+    'Por 7-10 días, o hasta 6 semanas. Junto con Atovacuona': 'For 7-10 days, or up to 6 weeks. Together with atovaquone',
+    'Inicio: 10 mg/Kg IV diaria. Continuación oral: [B] diaria para completar 10 días., # días oral:': 'Start: 10 mg/kg IV daily. Oral continuation: [B] daily to complete 10 days.',
+    'Si complicado o inmunocompromiso hasta 7-14 días.': 'If complicated or immunocompromised, up to 7-14 days.',
+    'Se prefiere ceftriaxona.': 'Ceftriaxone is preferred.',
+    'No es de primera línea.': 'Not first-line.',
+    'Para contactos de alto riesgo': 'For high-risk contacts',
+    'En mayores de 6 meses: [B] el día 1. después [A] diaria': 'In children older than 6 months: [B] on day 1, then [A] daily',
+    '10 mg/Kg IV diaria durante al menos 2 días, luego [A] oral diaria para completar 5 días. O [B] diaria durante 3 días': '10 mg/kg IV daily for at least 2 days, then [A] orally daily to complete 5 days. Or [B] daily for 3 days',
+    'Alternativa para >6 meses.': 'Alternative only for children >6 months.',
+    'Alternativa si alergia a penicilina. O [D] diaria durante 3 días': 'Alternative if penicillin allergy. Or [D] daily for 3 days',
+    'o [D] diaria durante 5–7 días': 'or [D] daily for 5-7 days',
+    'Primero descartar mycobacterias.': 'Rule out mycobacteria first.',
+    # schedule labels (H column)
+    '1 mes': '1 month',
+    'esquema de 10 días': '10-day regimen',
+    'completar 10 días de manejo': 'to complete 10 days of treatment',
+    'esquema de 5 días': '5-day regimen',
+    'dosis única': 'single dose',
+    'esquema de 3 días': '3-day regimen',
+    'esquema de 7 días': '7-day regimen',
+    '3 días adicionales VO': '3 additional days PO',
+    # --- Albendazol: dosis fijas -------------------------------------------
+    'Loiasis': 'Loiasis',
+    'Anquilostomiasis intestinal, lactantes ≥3 meses': 'Intestinal hookworm, infants ≥3 months',
+    'Estrongiloidiasis': 'Strongyloidiasis',
+    'Toxocariasis': 'Toxocariasis',
+    'Triquinelosis': 'Trichinellosis',
+    'Gnatostomiasis cutánea': 'Cutaneous gnathostomiasis',
+    'Ascariasis y anquilostomiasis intestinal en < 2 años': 'Ascariasis and intestinal hookworm in children < 2 years',
+    'Ascariasis y anquilostomiasis intestinal en >2 años, Enterobiasis (oxuriasis), y Tricuriasis (esquema alternativo; combinar con ivermectina o moxidectina)':
+        'Ascariasis and intestinal hookworm in children >2 years, enterobiasis (pinworm) and trichuriasis (alternative regimen; combine with ivermectin or moxidectin)',
+    'Larva migrans cutánea por uncinarias (anquilostomas), mayores de 2 años, y Tricuriasis (Si infestación intensa, doble de días. Combinar con ivermectina)':
+        'Cutaneous larva migrans (hookworm), older than 2 years, and trichuriasis (if heavy infestation, double the days. Combine with ivermectin)',
+    'Capilariasis': 'Capillariasis',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar medio frasco cada 12 horas. Fórmula por 21 frascos para 21 días.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take half a bottle every 12 hours. Prescribe 21 bottles for 21 days.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar medio frasco, dosis única, fórmula por un frasco.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take half a bottle as a single dose. Prescribe 1 bottle.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 7 frascos para 7 días.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle daily. Prescribe 7 bottles for 7 days.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 5 frascos para 5 días.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle daily. Prescribe 5 bottles for 5 days.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 10 frascos para 10 días.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle daily. Prescribe 10 bottles for 10 days.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día. Fórmula por 21 frascos para 21 días.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle daily. Prescribe 21 bottles for 21 days.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar medio frasco hoy y medio frasco en 15 días, fórmula por un frasco (el medicamento se conserva hasta 1 mes).':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take half a bottle today and half a bottle in 15 days. Prescribe 1 bottle (the medication keeps for up to 1 month).',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco hoy y un frasco en 15 días, fórmula por dos frascos.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle today and one bottle in 15 days. Prescribe 2 bottles.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día por 3 días, fórmula por 3 frascos.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle daily for 3 days. Prescribe 3 bottles.',
+    'Albendazol, frasco de 400 mg en 10 mL, Solución oral, tomar un frasco cada día por 10 días, fórmula por 10 frascos.':
+        'Albendazole, 400 mg bottle in 10 mL, oral solution: take one bottle daily for 10 days. Prescribe 10 bottles.',
+    'En hiperinfección o enfermedad diseminada prolongar hasta obtener pruebas negativas durante 2 semanas.':
+        'In hyperinfection or disseminated disease, continue until tests are negative for 2 weeks.',
+    'En larva migrans ocular se han descrito 2–4 semanas.': '2-4 weeks have been described for ocular larva migrans.',
+    'repetir en 2-3 semanas': 'repeat in 2-3 weeks',
+    # --- Albendazol: por peso ------------------------------------------------
+    'Larva migrans cutánea por uncinarias (anquilostomas), de 2 meses a 2 años': 'Cutaneous larva migrans (hookworm), 2 months to 2 years',
+    'Distomatosis hepática (clonorquiasis u opistorquiasis)': 'Liver fluke disease (clonorchiasis or opisthorchiasis)',
+    'Neurocisticercosis parenquimatosa (T. solium - tenia porcina)': 'Parenchymal neurocysticercosis (T. solium, pork tapeworm)',
+    'Microsporidiosis': 'Microsporidiosis',
+    'Baylisascaris procyonis': 'Baylisascaris procyonis',
+    'Hidatidosis (E. granulosus - uncinaria canina)': 'Hydatid disease (E. granulosus)',
+    'corticoide durante la primera semana, anticonvulsivantes si están indicados. Si >2 quistes viables añadir praziquantel.':
+        'Corticosteroid during the first week; anticonvulsants if indicated. If >2 viable cysts, add praziquantel.',
+    'Duración variable, individualizar si VIH': 'Variable duration; individualize if HIV',
+    'Puede prolongarse a 3-4 semanas. Iniciar dentro de los primeros 3 días tras exposición':
+        'May be extended to 3-4 weeks. Start within the first 3 days after exposure',
+    'Por 1 a 6 meses en enfermedad quística, por al menos 2 años en enfermedad alveolar':
+        'For 1 to 6 months in cystic disease, at least 2 years in alveolar disease',
+    # --- Ivermectina ---------------------------------------------------------
+    'Mansonelosis (Mansonella ozzardi y Mansonella streptocerca)': 'Mansonellosis (Mansonella ozzardi and Mansonella streptocerca)',
+    'Ascariasis': 'Ascariasis',
+    'Larva migrans cutánea por anquilostomas': 'Cutaneous larva migrans (hookworm)',
+    'Pediculosis púbica': 'Pubic lice (pediculosis pubis)',
+    'Escabiosis (sarna)': 'Scabies',
+    'Pediculosis capitis (piojos de la cabeza)': 'Head lice (pediculosis capitis)',
+    'Tricuriasis, combinado con albendazol, esquema alternativo de dosis única': 'Trichuriasis, combined with albendazole, alternative single-dose regimen',
+    'Tricuriasis, combinado con albendazol, esquema preferido de 3 días': 'Trichuriasis, combined with albendazole, preferred 3-day regimen',
+    'Estrongiloidiasis no complicada': 'Uncomplicated strongyloidiasis',
+    'Gnathostomiasis cutánea': 'Cutaneous gnathostomiasis',
+    'Estrongiloidiasis diseminada o hiperinfección': 'Disseminated strongyloidiasis or hyperinfection',
+    'Oncocercosis (Onchocerca volvulus)': 'Onchocerciasis (Onchocerca volvulus)',
+    'hoy y repetir en 14 días': 'today and repeat in 14 days',
+    'cada día por 3 días': 'daily for 3 days',
+    'cada día por 2 días': 'daily for 2 days',
+    'por 14 días': 'for 14 days',
+    'dosis única (requiere repetir cada 3 meses)': 'single dose (needs to be repeated every 3 months)',
+    'con albendazol': 'with albendazole',
+    'Requiere tratamiento prolongado y seguimiento especializado.': 'Requires prolonged treatment and specialist follow-up.',
+    'Actúa contra las microfilarias. Si se busca tratar las macrofilarias, puede iniciarse doxiciclina una semana después, según valoración especializada.':
+        'Acts against microfilariae. To treat macrofilariae, doxycycline may be started one week later, per specialist assessment.',
+    '1 vez al día hasta negativización de heces y/o esputo durante 2 semanas': 'Once daily until stool and/or sputum are negative for 2 weeks',
+    'Repetir cada 3–6 meses hasta estar asintomático': 'Repeat every 3-6 months until asymptomatic',
+    # --- Ampicilina ----------------------------------------------------------
+    'Infección gastrointestinal o genitourinaria': 'Gastrointestinal or genitourinary infection',
+    'Infección del tracto respiratorio': 'Respiratory tract infection',
+    'Gonorrea': 'Gonorrhea',
+    'shigelosis y algunas infecciones por Salmonella': 'shigellosis and some Salmonella infections',
+    'Se prefiere la amoxicilina': 'Amoxicillin is preferred',
+}
